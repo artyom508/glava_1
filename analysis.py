@@ -1,4 +1,4 @@
-(r'''# -*- coding: utf-8 -*-
+python -c "import pathlib; p = pathlib.Path('analysis.py'); p.write_text(r'''# -*- coding: utf-8 -*-
 import numpy as np
 import pandas as pd
 import matplotlib.pyplot as plt
